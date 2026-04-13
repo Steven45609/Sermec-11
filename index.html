@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SERMEC</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles/bootstrap.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="styles_2.css"/>
+  <link rel="stylesheet" href="https://img.icons8.com/officel/80/netflix.png" rel="stylesheet">
+  <link rel="stylesheet" href="https://img.icons8.com/ios-filled/50/hbo.png" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 25px;
+      right: 25px;
+      background-color: #25d366;
+      color: white;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 35px;
+      box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+      z-index: 1000;
+      animation: pulse 2s infinite;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .whatsapp-float i {
+      margin-top: 8px;
+    }
+
+    .whatsapp-float:hover {
+      background-color: #1ebe5d;
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #25d366;
+      text-decoration: none;
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6);
+      }
+      70% {
+        transform: scale(1.05);
+        box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+      }
+      100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+      }
+    }
+  </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-light position-fixed top-0 start-0 w-100 shadow-sm" id="navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center fw-bold text-dark" href="index.html">
+      <img src="Sermec.png" alt="Logo" width="40" height="23" class="me-2">
+      SERMEC
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav gap-2 align-items-lg-center">
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="index.html">INICIO</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="Nosotros.html">NOSOTROS</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link text-dark fw-semibold dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            SERVICIOS
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="Alquiler.html">Alquiler de Equipos</a></li>
+            <li><a class="dropdown-item" href="Fabricación.html">Servicios de Fabricación</a></li>
+            <li><a class="dropdown-item" href="Plantas_Industriales.html">Mantenimiento de Plantas Industriales</a></li>
+            <li><a class="dropdown-item" href="Plantas_Desalinizadoras.html">Mantenimiento de Plantas Desalinizadoras</a></li>
+            <li><a class="dropdown-item" href="Calderia.html">Caldería, Fabricación y Montaje de Estructuras Metálicas</a></li>
+            <li><a class="dropdown-item" href="Montaje_de_Piping.html">Fabricación y Montaje de Piping / Spool en Plantas</a></li>
+            <li><a class="dropdown-item" href="Soldaduras_especiales.html">Soldaduras Especiales</a></li>
+            <li><a class="dropdown-item" href="Arenado.html">Arenado y Pintura</a></li>
+            <li><a class="dropdown-item" href="Planos.html">Digitalización de Planos</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="Proyectos.html">PROYECTOS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="Certificaciones.html">CERTIFICACIONES</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="Ubicación.html">UBICACIÓN</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<section class="position-relative" style="height: 100vh;">
+  <div id="background-carousel" class="position-absolute top-0 start-0 w-100 z-n1" style="height: 100vh;">
+    <div class="carousel slide h-100" data-bs-ride="carousel" id="bgCarousel">
+      <div class="carousel-inner h-100">
+        <div class="carousel-item active h-100">
+          <img src="Foto Ilo 11.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Lima-1">
+        </div>
+        <div class="carousel-item h-100">
+          <img src="Foto Ilo 9.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Foto Ilo 9">
+        </div>
+        <div class="carousel-item h-100">
+          <img src="Foto Ilo 10.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Foto Ilo 16">
+        </div>
+        <div class="carousel-item h-100">
+          <img src="Sermec 1.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Sermec 1">
+        </div>
+        <div class="carousel-item h-100">
+          <img src="Sermec 2.PNG" class="d-block w-100 h-100 object-fit-cover" alt="Sermec 2">
+        </div>
+        <div class="carousel-item h-100">
+          <img src="Foto Ilo 17.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Foto Ilo 10">
+        </div>
+        <div class="carousel-item h-100">
+          <img src="Foto Ilo 16.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Foto Ilo 17">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="my-5 py-5 bienvenida">
+  <div class="container p-4 rounded text-center" style="max-width: 800px;">
+    <h1 class="display-5 fw-bold text-black text-center">¿Quiénes somos?</h1>
+    <br>
+    <p class="lead mt-3 text-dark" style="text-align: justify;">
+      Es una empresa peruana dedicada a brindar servicios de ingeniería, construcción y mantenimiento en sectores industriales como el eléctrico, minero e industrial. 
+      Se especializa en el desarrollo de proyectos electromecánicos, civiles y de automatización, ofreciendo soluciones integrales que incluyen consultoría, diseño, 
+      ejecución y puesta en marcha.
+      <br>
+      Cuenta con experiencia en el mercado y se caracteriza por su enfoque en la calidad, seguridad, innovación y mejora continua, apoyándose en personal técnico capacitado para atender diferentes necesidades empresariales.
+    </p>
+  </div>
+  <section class="py-5 bg-light" id="servicios">
+  <div class="container text-center">
+    <h1 class="fw-bold text-black mb-5">VALORES</h1>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+      <div class="col">
+        <div class="card-body-2 h-100 p-4">
+          <i class="fa-solid fa-scale-balanced text-danger" style="font-size: 50px;"></i>
+          <h5 class="card-title mt-3 fw-semibold">ÉTICA</h5>
+          <p class="text-muted">Respetan normas legales y mantienen un código de conducta empresarial.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card-body-2 h-100 p-4">
+          <i class="fa-solid fa-lightbulb text-danger" style="font-size: 50px;"></i>
+          <h5 class="card-title mt-3 fw-semibold">CREATIVIDAD</h5>
+          <p class="text-muted">La creatividad no se maneja como algo artístico, sino como una capacidad técnica orientada a resolver problemas industriales.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card-body-2 h-100 p-4">
+          <i class="fa-solid fa-hand-holding-hand text-danger" style="font-size: 50px;"></i>
+          <h5 class="card-title mt-3 fw-semibold">RESPETO</h5>
+          <p class="text-muted">Es un valor que sostiene su cultura organizacional y contribuye al éxito de sus proyectos.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card-body-2 h-100 p-4">
+          <i class="fa-solid fa-chart-line text-danger" style="font-size: 50px;"></i>
+          <h5 class="card-title mt-3 fw-semibold">RESPONSABILIDAD</h5>
+          <p class="text-muted">Promueven una cultura de compromiso con la sociedad y su entorno.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card-body-2 h-100 p-4">
+          <i class="fa-solid fa-recycle text-danger" style="font-size: 50px;"></i>
+          <h5 class="card-title mt-3 fw-semibold">COMPROMISO AMBIENTAL</h5>
+          <p class="text-muted">Buscan proteger el medio ambiente y evitar la contaminación en sus operaciones.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card-body-2 h-100 p-4">
+          <i class="fa-solid fa-arrows-rotate text-danger" style="font-size: 50px;"></i>
+          <h5 class="card-title mt-3 fw-semibold">MEJORA CONTINUA</h5>
+          <p class="text-muted">Fomentan el aprendizaje constante y el desarrollo de sus trabajadores.</p>
+        </div>
+      </div>
+    </div>
+    <p class="fs-5 mt-5 fw-semibold text-secondary">
+      "Servicios y Reparaciones Mecánicas Especiales"
+    </p>
+    <a class="nav-link text-dark" href="Historia.html">¿Deseas conocer nuestra historia?</a>
+  </div>
+</section>
+
+  <div class="container my-5">
+    <div class="bg-white border rounded-4 shadow p-5 text-center">
+      <h3 class="mb-4">Horarios de Ingreso y Salida</h3>
+      <h4 class="mb-3">Lunes - Sábado</h4>
+      <div class="row justify-content-center">
+        <div class="col-md-4 d-flex align-items-center justify-content-center mb-3">
+          <i class="bi bi-door-open display-4 me-3 text-success"></i>
+          <div>
+            <h5 class="mb-1">Ingreso</h5>
+            <p class="mb-0">Desde las 8:00 AM</p>
+          </div>
+        </div>
+        <div class="col-md-4 d-flex align-items-center justify-content-center mb-3">
+          <i class="bi bi-box-arrow-left display-4 me-3 text-danger"></i>
+          <div>
+            <h5 class="mb-1">Salida</h5>
+            <p class="mb-0">Hasta las 4:00 PM</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="text-black text-center py-4">
+  <div class="container">
+    <p class="mb-2">&copy; 2026 SERMEC | Todos los derechos reservados</p>
+    <div class="d-flex flex-column flex-md-row justify-content-center align-items-center gap-3">
+      <a href="https://www.facebook.com/profile.php?id=100017031213212" class="text-black text-decoration-none">
+        <i class="bi bi-facebook"></i> Facebook
+      </a>
+      <span><i class="bi bi-telephone-fill"></i> (053) 495247</span>
+      <a href="mailto:recursos.humanos@soldesp.com.pe" class="text-black text-decoration-none">
+        <i class="bi bi-envelope"></i> recursos.humanos@soldesp.com.pe
+      </a>
+    </div>
+  </div>
+  <script>
+    let prevScrollpos = window.pageYOffset;
+    const navbar = document.getElementById("navbar");
+
+    window.onscroll = function () {
+      let currentScrollPos = window.pageYOffset;
+      if (prevScrollpos > currentScrollPos) {
+        navbar.style.top = "0";
+      } else {
+        navbar.style.top = "-80px";
+      }
+      prevScrollpos = currentScrollPos;
+    };
+  </script>
+</footer>
+<a href="https://wa.link/u9j87k"
+     class="whatsapp-float"
+     target="_blank"
+     title="Reservar por WhatsApp">
+     <i class="bi bi-whatsapp"></i>
+  </a>
+</body>
+</html>

@@ -1,0 +1,97 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+footer {
+    margin-top: auto;
+    background-color: rgb(19, 150, 238);
+}
+
+#background-carousel {
+    height: 100%;
+}
+
+body{
+    font-family: 'Bell MT', 'Playfair Display', Georgia, serif;
+    background-color: rgb(202, 241, 247);
+}
+
+#navbar {
+  transition: top 0.4s ease-in-out;
+}
+
+.navbar-nav .nav-link:hover {
+  color: red !important;
+  transform: scale(1.05);
+}
+
+.navbar-brand:hover {
+  opacity: 0.9;
+}
+
+
+.card-body {
+    height: 250px;
+    overflow-y: auto;
+}
+
+.card-body-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center; 
+  text-align: center; 
+  height: 200px;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#background-carousel {
+  height: 645px;
+  overflow: hidden;
+}
+
+#background-carousel .carousel-item img {
+  height: 100vh;
+  object-fit: cover;
+}
+
+
+#navbar {
+  transition: top 0.4s ease-in-out;
+}
+
+.navbar {
+    z-index: 10; 
+    position: relative;
+}
+
+.hero-box {
+  background: rgba(255, 255, 255, 0.897);
+  padding: 12px 20px;
+  border-radius: 12px;
+  backdrop-filter: blur(5px);
+  max-width: 500px;
+}
+
+.sidebar-servicios {
+  background: #ffffff;
+  border-left: 5px solid #dc3545; /* rojo tipo empresa */
+  border-radius: 10px;
+}
+
+.servicio-link {
+  color: rgb(0, 0, 0);
+}
+
+.servicio-link:hover {
+  color: #dc3545;
+}

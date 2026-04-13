@@ -1,0 +1,90 @@
+body{
+    font-family: 'Bell MT', 'Playfair Display', Georgia, serif;
+    background-color: rgb(159, 205, 248);
+}
+
+.bienvenida {
+  margin-top: 20px !important;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.carousel-item img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+#background-carousel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100dvh; 
+  height: 100vh; 
+  overflow: hidden;
+}
+
+.position-relative {
+  position: relative;
+  width: 100%;
+  min-height: 100dvh;
+  min-height: 100vh;
+}
+
+@media (max-width: 768px) {
+  #background-carousel {
+    height: calc(70dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  }
+  
+  .position-relative {
+    min-height: calc(70dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  }
+  
+  .hero-content {
+    padding: 15px !important;
+    margin: 10px;
+    background: rgba(226, 226, 220, 0.92) !important;
+  }
+  
+  .hero-content h1 {
+    font-size: 1.5rem !important;
+    margin-bottom: 10px !important;
+  }
+  
+  .hero-content p {
+    font-size: 0.85rem !important;
+    line-height: 1.4;
+  }
+}
+
+@media (max-width: 1024px) and (min-width: 769px) {
+  #background-carousel {
+    height: 100dvh;
+    height: 100vh;
+  }
+}
+
+.service-img {
+  max-width: 60px;
+  height: auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+@supports (height: 100dvh) {
+  #background-carousel {
+    height: 100dvh;
+  }
+  .position-relative {
+    min-height: 100dvh;
+  }
+}

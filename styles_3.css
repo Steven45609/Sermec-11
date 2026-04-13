@@ -1,0 +1,45 @@
+.card-descarga {
+  width: 100%;       
+  max-width: 320px;   
+  height: 120px;
+
+  margin: 0 auto;     
+}
+
+.card-descarga {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 140px;
+  background: #f8f9fa;
+  border-radius: 15px;
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.card-descarga:hover {
+  transform: translateY(-5px);
+  background: #e9ecef;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card-descarga i {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+/* Colores por tipo */
+.excel { color: #28a745; }
+.word { color: #0d6efd; }
+.pdf { color: #dc3545; }
+.doc { color: #6c757d; }
+
+@media (max-width: 576px) {
+  .descargas-grid {
+    grid-template-columns: 1fr; 
+  }
+}
